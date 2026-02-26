@@ -1,0 +1,43 @@
+body {
+    background-color: rgb(0, 255, 204);
+}
+
+div {
+    /* width:100%; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+
+}
+
+div #form {
+    padding: 50px;
+    /* display: flex;
+    align-items: center;
+    justify-content: center; */
+
+    #inputValue {
+        border-radius: 5px;
+        /* outline: 0px; */
+        border: 1px solid green;
+
+    }
+
+    #inputValue:focus {
+        outline: 0px;
+    }
+
+    button {
+        background-color: green;
+        height: 22px;
+        width: 50px;
+        background-color: aquamarine;
+        border-radius: 5px;
+        border: 2px solid blue;
+    }
+
+    button:hover {
+        background-color: brown;
+    }
+}
